@@ -1,15 +1,15 @@
 class Sproozi < Formula
   desc "Run agents with limited permissions in Linux containers"
   homepage "https://github.com/andrewmccall/sproozi"
-  url "https://github.com/andrewmccall/sproozi/releases/download/v0.2.6/sproozi_0.2.6_source.tar.gz"
-  sha256 "67e8a80250dd1555efd5dd59743acc29f86e6987d08209caaf52110b70d28456"
+  url "https://github.com/andrewmccall/sproozi/releases/download/v0.3.0/sproozi_0.3.0_source.tar.gz"
+  sha256 "0f5a0b1c219c57e6f6ce834deb75c932ef5207df06e10d1fa6dfa461dbc60275"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/andrewmccall/homebrew-tap/releases/download/bottles-42913589507-1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "5d6f1a3d4c9a380776ecfefa08b3fe3289206710cbe853ce06e6d1d6ff5fd35e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "6985050813f6e58d7e6a82c439f36c7422e2c0a3e991e37c88608211ba536235"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "24f09a60091fad435253700fc8819a6460bde1eb6b6933136e2ea8056ec6025b"
+    root_url "https://github.com/andrewmccall/homebrew-tap/releases/download/bottles-48270811278-1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "d4228d9563c464f67244dbb38d5bbfe6805e91a2f01a68f7d25ac9ecf43eb8eb"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "aa3a2a54b64d2550b629ea5ae093cd02e521325d50a9bfe601f4072901699b13"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "16d404c24c12d9375564f77b84a301982f8b901455f267df1fda093ee9625c36"
   end
 
   depends_on "go" => :build
